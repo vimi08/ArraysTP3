@@ -8,14 +8,14 @@ const pantalla = document.getElementById("pantalla");
 // recibe un número y devuelve si es par o impar
 const esParOImpar = (numero) => {
   if (numero % 2 === 0) {
-    return `El número ${numero} es PAR`;
+    return `El número ${numero} es par`;
   } else {
-    return `El número ${numero} es IMPAR`;
+    return `El número ${numero} es impar`;
   }
 };
 
 //se pide el num
-const numeroIngresado = parseInt(prompt("Ingresa un número entero:"));
+const numeroIngresado = parseInt(prompt("Ingresá un número entero:"));
 
 const resultado = esParOImpar(numeroIngresado);
 console.log(resultado);
